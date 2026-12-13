@@ -154,3 +154,20 @@ footer {
 footer p {
     margin: 0;
 }
+
+@media (min-width: 768px) {
+    main {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    nav ul {
+        align-items: center;
+        flex-direction: row;
+        gap: 16px;
+        justify-content: flex-start;
+    }
+
+    #contact {
+        grid-column: 1 / -1;
+    }
+}
