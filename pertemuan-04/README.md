@@ -3,7 +3,7 @@
 
 ## Pengembangan
 
-- Artefak P3 disalin ke direktori `pertemuan-04/` sebagai baseline, termasuk `index.html` dan `img/foto-profil.jpg`.
+- Artefak P3 disalin ke direktori `pertemuan-04/` sebagai baseline, termasuk `index.html` dan `img/foto-profil.jpeg`.
 - CSS internal dipisahkan dari `index.html` ke `style.css` dan dihubungkan dengan elemen `<link>`.
 - CSS Box Model diterapkan melalui `box-sizing: border-box`, padding, border, dan margin pada elemen utama.
 - Navigasi disusun dengan Flexbox; pada viewport kecil arahnya vertikal dan pada viewport desktop menjadi horizontal.
