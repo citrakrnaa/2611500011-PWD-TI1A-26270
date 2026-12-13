@@ -40,6 +40,12 @@ nav a {
     text-decoration: none;
 }
 
+main {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1fr;
+}
+
 section {
     width: 100%;
 }
