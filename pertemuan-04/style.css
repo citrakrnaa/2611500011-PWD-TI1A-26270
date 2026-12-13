@@ -1,32 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #f4f7fb;
-    color: #1f2937;
+    background-color: #eef2f7;
+    color: #111827;
     font-family: Arial, sans-serif;
     margin: 0;
+    padding: 12px;
 }
 
-header,
-main,
-footer {
-    margin: 20px;
-}
-
-header,
-footer {
-    background-color: #12345a;
+header {
+    background-color: #003366;
     color: #ffffff;
-    padding: 16px;
+    border: 1px solid #00264d;
+    margin-bottom: 20px;
+    padding: 20px;
 }
 
-nav a {
-    color: #ffffff;
+header h1 {
+    font-size: 28px;
+    margin: 0 0 16px;
+}
+
+section {
+    width: 100%;
+}
+
+#home {
+    background-color: #ffffff;
+    border: 1px solid #d0d7de;
+    margin: 0;
+    padding: 20px;
+}
+
+#home h2 {
+    border-bottom: 2px solid #003366;
+    color: #003366;
+    margin: 0 0 16px;
+    padding-bottom: 6px;
+}
+
+#home p {
+    line-height: 1.6;
+    margin: 0 0 16px;
+}
+
+#home img {
+    border: 1px solid #cbd5e1;
+    display: block;
+    height: auto;
+    max-width: 100%;
+    width: 240px;
 }
 
 #about,
 #contact {
     background-color: #ffffff;
     border: 1px solid #cbd5e1;
-    margin: 20px 0;
+    margin: 0;
     padding: 20px;
 }
 
@@ -36,6 +68,10 @@ nav a {
     color: #12345a;
     margin-bottom: 16px;
     padding-bottom: 6px;
+}
+
+#about h2 {
+    margin-top: 0;
 }
 
 .form-group {
@@ -49,13 +85,28 @@ nav a {
     font-weight: bold;
 }
 
+#about p {
+    line-height: 1.5;
+}
+
+#contact h2 {
+    margin-top: 0;
+}
+
 .input-form {
     background-color: #ffffff;
     border: 1px solid #94a3b8;
     color: #111827;
     font: 16px Arial, sans-serif;
     margin: 6px 0;
+    max-width: 100%;
     padding: 8px;
+    width: 100%;
+}
+
+#contact textarea {
+    min-height: 80px;
+    resize: vertical;
 }
 
 #contact button {
@@ -65,9 +116,18 @@ nav a {
     font: bold 16px Arial, sans-serif;
     margin: 8px 8px 0 0;
     padding: 8px 14px;
+    cursor: pointer;
 }
 
-#home img {
-    border: 1px solid #cbd5e1;
-    margin: 8px 0;
+footer {
+    background-color: #003366;
+    border: 1px solid #00264d;
+    color: #ffffff;
+    margin-top: 20px;
+    padding: 14px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
 }
