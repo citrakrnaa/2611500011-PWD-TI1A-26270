@@ -1,0 +1,73 @@
+body {
+    background-color: #f4f7fb;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header,
+main,
+footer {
+    margin: 20px;
+}
+
+header,
+footer {
+    background-color: #12345a;
+    color: #ffffff;
+    padding: 16px;
+}
+
+nav a {
+    color: #ffffff;
+}
+
+#about,
+#contact {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    margin: 20px 0;
+    padding: 20px;
+}
+
+#about h2,
+#contact h2 {
+    border-bottom: 2px solid #12345a;
+    color: #12345a;
+    margin-bottom: 16px;
+    padding-bottom: 6px;
+}
+
+.form-group {
+    border-bottom: 1px solid #e2e8f0;
+    margin: 12px 0;
+    padding: 8px 0;
+}
+
+#contact label {
+    color: #1f2937;
+    font-weight: bold;
+}
+
+.input-form {
+    background-color: #ffffff;
+    border: 1px solid #94a3b8;
+    color: #111827;
+    font: 16px Arial, sans-serif;
+    margin: 6px 0;
+    padding: 8px;
+}
+
+#contact button {
+    background-color: #12345a;
+    border: 1px solid #12345a;
+    color: #ffffff;
+    font: bold 16px Arial, sans-serif;
+    margin: 8px 8px 0 0;
+    padding: 8px 14px;
+}
+
+#home img {
+    border: 1px solid #cbd5e1;
+    margin: 8px 0;
+}
